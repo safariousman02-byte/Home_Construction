@@ -1,16 +1,51 @@
-# React + Vite
+# Home Construction — Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A luxury architecture & construction landing page built with **React + Vite + Tailwind CSS v4** for a Cameroonian construction company.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Hero Section
 
-## React Compiler
+![Hero](./public/home.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### About & Services
 
-## Expanding the ESLint configuration
+![About & Services](./public/about.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Projects, Featured & Testimonials
+
+![Projects & Testimonials](./public/testimonies.png)
+
+## Tech Stack
+
+- React 18 (Vite)
+- Tailwind CSS v4 (`@tailwindcss/vite`)
+- Lucide React (icons)
+- Framer Motion (installed, ready for animations)
+
+## Project Architecture
+
+```text
+src/
+├── assets/                 # Local images/logos
+├── components/
+│   ├── layout/
+│   │   ├── Navbar.jsx      # Top navigation + consultation CTA
+│   │   └── Footer.jsx      # Legal bar, socials, copyright
+│   ├── sections/
+│   │   ├── Hero.jsx        # Section 1: Fullscreen hero + stats
+│   │   ├── About.jsx       # Section 2: Studio intro + features
+│   │   ├── Services.jsx    # Section 3: 6 service cards
+│   │   ├── Projects.jsx    # Section 4: 4-image gallery
+│   │   ├── Featured.jsx    # Section 5: Featured project
+│   │   ├── Testimonials.jsx# Section 6: Client review
+│   │   └── CTA.jsx         # Section 7: Consultation banner
+│   └── ui/
+│       ├── Button.jsx      # Reusable pill button
+│       └── SectionTitle.jsx# Uppercase section label
+├── pages/
+│   └── LandingPage.jsx     # Section assembler
+├── App.jsx                 # Root component
+├── main.jsx                # Entry point
+└── index.css               # Tailwind v4 import + theme tokens
+```
